@@ -14,12 +14,12 @@ to employ its various functionalities. The help line displays what the particula
 parser = argparse.ArgumentParser()
 parser.add_argument("-c", "--count", type=int, help="Enter number of packets to capture")
 parser.add_argument("-p", "--protocol", type=str, nargs='*', help="Filter for protocol")
-parser.add_argument("-he", "--header", type=str, help="Extract and display the specified header.")
+parser.add_argument("-he", "--header", type=str, help="Extract and display the specified header for the protocol entered as the argument -he [protocol]")
 parser.add_argument("-src", "--source_ip", type=str, help="Filter for source ip address")
 parser.add_argument("-dst", "--destination_ip", type=str, help="Filter for destination ip address")
 parser.add_argument("-r", "--read_file", type=str, help="Read a Packet Capture file")
 parser.add_argument("-w", "--write_file", type=str, help="Write to a Packet Capture file")
-parser.add_argument("-flags", "--flags", type=str, help="Print out the packet flags") 
+parser.add_argument("-flags", "--flags", type=str, help="Print out the packet flags for the protocol entered as the argument -flags [protocol]") 
 args = parser.parse_args()
 
 """
