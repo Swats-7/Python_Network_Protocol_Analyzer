@@ -1,7 +1,7 @@
 # Network Protocol Analyzer 
 
 # Description 
-This is a custom network command line network protocol analyzer.
+This is a custom command line network protocol analyzer.
 
 # What is a network protocol analyzer or Packet Sniffer 
 Data is being transported constantly to and from our devices, this data is transported across the internet or
@@ -13,9 +13,11 @@ the time when it was recieved or sent out, the content which it carries, the pro
 To read more about the OSI model check out [https://www.ibm.com/think/topics/osi-model](https://www.ibm.com/think/topics/osi-model)
 
 ## The Problem
-Most open source intrusion detection systems (which are built on top of network protocol analyzers) have limited customizability for personal use.
+Data flows in and out of our devices constantly, there must be a way to analyze this in real time for security reasons or general curiosity. Moreover most open source intrusion detection systems (which are built on top of network protocol analyzers) have limited customizability for personal use.
 
 ## How It Works
+
+![SimpleFlowchart](images/SimpleFlowchart.png)
 
 - On execution the program starts capturing data to and from your device.
 - It prints the parsed data into the CLI until a person quits by pressing 'q'.
@@ -55,6 +57,9 @@ To stop the program simply press q on the keyboard
 The different options for the program and how to use them can be seen using the -h option in the command line : 
 
 ![help](images/help.png)
+
+## Demo 
+[Demo video](https://www.youtube.com/watch?v=vu-UbfDeeg0)
 
 # Roadmap 
 
